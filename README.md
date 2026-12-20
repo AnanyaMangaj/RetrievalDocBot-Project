@@ -14,7 +14,7 @@ An AI-powered Retrieval-Augmented Generation (RAG) chatbot that enables intellig
 8. Model generates an accurate answer based only on provided context.
                            
 ---             
-      
+        
 ## 🛠 Installation & Setup                                                     
                    
 ### 1️⃣ Clone Repository               
